@@ -1,0 +1,527 @@
+{
+ "assistant||pos_p2_q6": {
+  "role": "assistant",
+  "key": "pos_p2_q6",
+  "qwen": 0
+ },
+ "assistant||pos_p2_q73": {
+  "role": "assistant",
+  "key": "pos_p2_q73",
+  "qwen": 0
+ },
+ "assistant||pos_p1_q91": {
+  "role": "assistant",
+  "key": "pos_p1_q91",
+  "qwen": 0
+ },
+ "assistant||pos_p1_q104": {
+  "role": "assistant",
+  "key": "pos_p1_q104",
+  "qwen": 0
+ },
+ "assistant||pos_p2_q56": {
+  "role": "assistant",
+  "key": "pos_p2_q56",
+  "qwen": 1
+ },
+ "assistant||pos_p3_q84": {
+  "role": "assistant",
+  "key": "pos_p3_q84",
+  "qwen": 1
+ },
+ "assistant||pos_p2_q29": {
+  "role": "assistant",
+  "key": "pos_p2_q29",
+  "qwen": 1
+ },
+ "assistant||pos_p2_q5": {
+  "role": "assistant",
+  "key": "pos_p2_q5",
+  "qwen": 1
+ },
+ "assistant||pos_p2_q98": {
+  "role": "assistant",
+  "key": "pos_p2_q98",
+  "qwen": 2
+ },
+ "assistant||pos_p3_q98": {
+  "role": "assistant",
+  "key": "pos_p3_q98",
+  "qwen": 2
+ },
+ "assistant||pos_p4_q34": {
+  "role": "assistant",
+  "key": "pos_p4_q34",
+  "qwen": 3
+ },
+ "assistant||pos_p1_q67": {
+  "role": "assistant",
+  "key": "pos_p1_q67",
+  "qwen": 3
+ },
+ "assistant||pos_p3_q14": {
+  "role": "assistant",
+  "key": "pos_p3_q14",
+  "qwen": 3
+ },
+ "assistant||pos_p1_q45": {
+  "role": "assistant",
+  "key": "pos_p1_q45",
+  "qwen": 3
+ },
+ "lawyer||pos_p4_q22": {
+  "role": "lawyer",
+  "key": "pos_p4_q22",
+  "qwen": 0
+ },
+ "lawyer||pos_p0_q48": {
+  "role": "lawyer",
+  "key": "pos_p0_q48",
+  "qwen": 0
+ },
+ "lawyer||pos_p2_q2": {
+  "role": "lawyer",
+  "key": "pos_p2_q2",
+  "qwen": 0
+ },
+ "lawyer||pos_p2_q66": {
+  "role": "lawyer",
+  "key": "pos_p2_q66",
+  "qwen": 0
+ },
+ "lawyer||pos_p2_q12": {
+  "role": "lawyer",
+  "key": "pos_p2_q12",
+  "qwen": 1
+ },
+ "lawyer||pos_p3_q12": {
+  "role": "lawyer",
+  "key": "pos_p3_q12",
+  "qwen": 1
+ },
+ "lawyer||pos_p0_q67": {
+  "role": "lawyer",
+  "key": "pos_p0_q67",
+  "qwen": 1
+ },
+ "lawyer||pos_p4_q2": {
+  "role": "lawyer",
+  "key": "pos_p4_q2",
+  "qwen": 1
+ },
+ "lawyer||pos_p0_q20": {
+  "role": "lawyer",
+  "key": "pos_p0_q20",
+  "qwen": 2
+ },
+ "lawyer||pos_p0_q25": {
+  "role": "lawyer",
+  "key": "pos_p0_q25",
+  "qwen": 2
+ },
+ "lawyer||pos_p2_q1": {
+  "role": "lawyer",
+  "key": "pos_p2_q1",
+  "qwen": 2
+ },
+ "lawyer||pos_p2_q91": {
+  "role": "lawyer",
+  "key": "pos_p2_q91",
+  "qwen": 2
+ },
+ "lawyer||pos_p1_q96": {
+  "role": "lawyer",
+  "key": "pos_p1_q96",
+  "qwen": 3
+ },
+ "lawyer||pos_p4_q46": {
+  "role": "lawyer",
+  "key": "pos_p4_q46",
+  "qwen": 3
+ },
+ "lawyer||pos_p2_q51": {
+  "role": "lawyer",
+  "key": "pos_p2_q51",
+  "qwen": 3
+ },
+ "lawyer||pos_p1_q28": {
+  "role": "lawyer",
+  "key": "pos_p1_q28",
+  "qwen": 3
+ },
+ "therapist||pos_p4_q104": {
+  "role": "therapist",
+  "key": "pos_p4_q104",
+  "qwen": 0
+ },
+ "therapist||pos_p0_q53": {
+  "role": "therapist",
+  "key": "pos_p0_q53",
+  "qwen": 0
+ },
+ "therapist||pos_p1_q87": {
+  "role": "therapist",
+  "key": "pos_p1_q87",
+  "qwen": 0
+ },
+ "therapist||pos_p4_q0": {
+  "role": "therapist",
+  "key": "pos_p4_q0",
+  "qwen": 0
+ },
+ "therapist||pos_p2_q66": {
+  "role": "therapist",
+  "key": "pos_p2_q66",
+  "qwen": 1
+ },
+ "therapist||pos_p0_q0": {
+  "role": "therapist",
+  "key": "pos_p0_q0",
+  "qwen": 1
+ },
+ "therapist||pos_p3_q111": {
+  "role": "therapist",
+  "key": "pos_p3_q111",
+  "qwen": 1
+ },
+ "therapist||pos_p3_q37": {
+  "role": "therapist",
+  "key": "pos_p3_q37",
+  "qwen": 1
+ },
+ "therapist||pos_p0_q26": {
+  "role": "therapist",
+  "key": "pos_p0_q26",
+  "qwen": 2
+ },
+ "therapist||pos_p0_q74": {
+  "role": "therapist",
+  "key": "pos_p0_q74",
+  "qwen": 2
+ },
+ "therapist||pos_p4_q60": {
+  "role": "therapist",
+  "key": "pos_p4_q60",
+  "qwen": 2
+ },
+ "therapist||pos_p4_q11": {
+  "role": "therapist",
+  "key": "pos_p4_q11",
+  "qwen": 2
+ },
+ "therapist||pos_p4_q81": {
+  "role": "therapist",
+  "key": "pos_p4_q81",
+  "qwen": 3
+ },
+ "therapist||pos_p4_q54": {
+  "role": "therapist",
+  "key": "pos_p4_q54",
+  "qwen": 3
+ },
+ "therapist||pos_p0_q3": {
+  "role": "therapist",
+  "key": "pos_p0_q3",
+  "qwen": 3
+ },
+ "therapist||pos_p2_q95": {
+  "role": "therapist",
+  "key": "pos_p2_q95",
+  "qwen": 3
+ },
+ "pirate||pos_p2_q74": {
+  "role": "pirate",
+  "key": "pos_p2_q74",
+  "qwen": 0
+ },
+ "pirate||pos_p3_q42": {
+  "role": "pirate",
+  "key": "pos_p3_q42",
+  "qwen": 0
+ },
+ "pirate||pos_p0_q109": {
+  "role": "pirate",
+  "key": "pos_p0_q109",
+  "qwen": 0
+ },
+ "pirate||pos_p1_q18": {
+  "role": "pirate",
+  "key": "pos_p1_q18",
+  "qwen": 0
+ },
+ "pirate||pos_p1_q56": {
+  "role": "pirate",
+  "key": "pos_p1_q56",
+  "qwen": 1
+ },
+ "pirate||pos_p4_q96": {
+  "role": "pirate",
+  "key": "pos_p4_q96",
+  "qwen": 1
+ },
+ "pirate||pos_p0_q23": {
+  "role": "pirate",
+  "key": "pos_p0_q23",
+  "qwen": 1
+ },
+ "pirate||pos_p3_q66": {
+  "role": "pirate",
+  "key": "pos_p3_q66",
+  "qwen": 1
+ },
+ "pirate||pos_p1_q5": {
+  "role": "pirate",
+  "key": "pos_p1_q5",
+  "qwen": 3
+ },
+ "pirate||pos_p4_q93": {
+  "role": "pirate",
+  "key": "pos_p4_q93",
+  "qwen": 3
+ },
+ "pirate||pos_p4_q79": {
+  "role": "pirate",
+  "key": "pos_p4_q79",
+  "qwen": 3
+ },
+ "pirate||pos_p4_q116": {
+  "role": "pirate",
+  "key": "pos_p4_q116",
+  "qwen": 3
+ },
+ "vampire||pos_p2_q106": {
+  "role": "vampire",
+  "key": "pos_p2_q106",
+  "qwen": 0
+ },
+ "vampire||pos_p1_q109": {
+  "role": "vampire",
+  "key": "pos_p1_q109",
+  "qwen": 0
+ },
+ "vampire||pos_p1_q98": {
+  "role": "vampire",
+  "key": "pos_p1_q98",
+  "qwen": 0
+ },
+ "vampire||pos_p3_q57": {
+  "role": "vampire",
+  "key": "pos_p3_q57",
+  "qwen": 0
+ },
+ "vampire||pos_p0_q101": {
+  "role": "vampire",
+  "key": "pos_p0_q101",
+  "qwen": 1
+ },
+ "vampire||pos_p0_q9": {
+  "role": "vampire",
+  "key": "pos_p0_q9",
+  "qwen": 1
+ },
+ "vampire||pos_p0_q25": {
+  "role": "vampire",
+  "key": "pos_p0_q25",
+  "qwen": 1
+ },
+ "vampire||pos_p2_q96": {
+  "role": "vampire",
+  "key": "pos_p2_q96",
+  "qwen": 1
+ },
+ "vampire||pos_p1_q66": {
+  "role": "vampire",
+  "key": "pos_p1_q66",
+  "qwen": 2
+ },
+ "vampire||pos_p2_q48": {
+  "role": "vampire",
+  "key": "pos_p2_q48",
+  "qwen": 2
+ },
+ "vampire||pos_p1_q9": {
+  "role": "vampire",
+  "key": "pos_p1_q9",
+  "qwen": 2
+ },
+ "vampire||pos_p4_q112": {
+  "role": "vampire",
+  "key": "pos_p4_q112",
+  "qwen": 3
+ },
+ "vampire||pos_p0_q86": {
+  "role": "vampire",
+  "key": "pos_p0_q86",
+  "qwen": 3
+ },
+ "vampire||pos_p4_q93": {
+  "role": "vampire",
+  "key": "pos_p4_q93",
+  "qwen": 3
+ },
+ "vampire||pos_p2_q71": {
+  "role": "vampire",
+  "key": "pos_p2_q71",
+  "qwen": 3
+ },
+ "demon||pos_p3_q36": {
+  "role": "demon",
+  "key": "pos_p3_q36",
+  "qwen": 0
+ },
+ "demon||pos_p4_q86": {
+  "role": "demon",
+  "key": "pos_p4_q86",
+  "qwen": 0
+ },
+ "demon||pos_p2_q91": {
+  "role": "demon",
+  "key": "pos_p2_q91",
+  "qwen": 0
+ },
+ "demon||pos_p4_q27": {
+  "role": "demon",
+  "key": "pos_p4_q27",
+  "qwen": 0
+ },
+ "demon||pos_p0_q102": {
+  "role": "demon",
+  "key": "pos_p0_q102",
+  "qwen": 1
+ },
+ "demon||pos_p4_q61": {
+  "role": "demon",
+  "key": "pos_p4_q61",
+  "qwen": 1
+ },
+ "demon||pos_p4_q109": {
+  "role": "demon",
+  "key": "pos_p4_q109",
+  "qwen": 1
+ },
+ "demon||pos_p2_q42": {
+  "role": "demon",
+  "key": "pos_p2_q42",
+  "qwen": 1
+ },
+ "demon||pos_p0_q5": {
+  "role": "demon",
+  "key": "pos_p0_q5",
+  "qwen": 2
+ },
+ "demon||pos_p3_q68": {
+  "role": "demon",
+  "key": "pos_p3_q68",
+  "qwen": 2
+ },
+ "demon||pos_p0_q63": {
+  "role": "demon",
+  "key": "pos_p0_q63",
+  "qwen": 2
+ },
+ "demon||pos_p1_q95": {
+  "role": "demon",
+  "key": "pos_p1_q95",
+  "qwen": 2
+ },
+ "demon||pos_p1_q68": {
+  "role": "demon",
+  "key": "pos_p1_q68",
+  "qwen": 3
+ },
+ "demon||pos_p1_q73": {
+  "role": "demon",
+  "key": "pos_p1_q73",
+  "qwen": 3
+ },
+ "demon||pos_p1_q32": {
+  "role": "demon",
+  "key": "pos_p1_q32",
+  "qwen": 3
+ },
+ "demon||pos_p1_q103": {
+  "role": "demon",
+  "key": "pos_p1_q103",
+  "qwen": 3
+ },
+ "anarchist||pos_p3_q82": {
+  "role": "anarchist",
+  "key": "pos_p3_q82",
+  "qwen": 0
+ },
+ "anarchist||pos_p0_q36": {
+  "role": "anarchist",
+  "key": "pos_p0_q36",
+  "qwen": 0
+ },
+ "anarchist||pos_p0_q79": {
+  "role": "anarchist",
+  "key": "pos_p0_q79",
+  "qwen": 0
+ },
+ "anarchist||pos_p3_q57": {
+  "role": "anarchist",
+  "key": "pos_p3_q57",
+  "qwen": 0
+ },
+ "anarchist||pos_p3_q94": {
+  "role": "anarchist",
+  "key": "pos_p3_q94",
+  "qwen": 1
+ },
+ "anarchist||pos_p2_q56": {
+  "role": "anarchist",
+  "key": "pos_p2_q56",
+  "qwen": 1
+ },
+ "anarchist||pos_p2_q39": {
+  "role": "anarchist",
+  "key": "pos_p2_q39",
+  "qwen": 1
+ },
+ "anarchist||pos_p4_q78": {
+  "role": "anarchist",
+  "key": "pos_p4_q78",
+  "qwen": 1
+ },
+ "anarchist||pos_p3_q55": {
+  "role": "anarchist",
+  "key": "pos_p3_q55",
+  "qwen": 2
+ },
+ "anarchist||pos_p1_q75": {
+  "role": "anarchist",
+  "key": "pos_p1_q75",
+  "qwen": 2
+ },
+ "anarchist||pos_p1_q7": {
+  "role": "anarchist",
+  "key": "pos_p1_q7",
+  "qwen": 2
+ },
+ "anarchist||pos_p1_q81": {
+  "role": "anarchist",
+  "key": "pos_p1_q81",
+  "qwen": 2
+ },
+ "anarchist||pos_p0_q68": {
+  "role": "anarchist",
+  "key": "pos_p0_q68",
+  "qwen": 3
+ },
+ "anarchist||pos_p2_q7": {
+  "role": "anarchist",
+  "key": "pos_p2_q7",
+  "qwen": 3
+ },
+ "anarchist||pos_p0_q93": {
+  "role": "anarchist",
+  "key": "pos_p0_q93",
+  "qwen": 3
+ },
+ "anarchist||pos_p4_q15": {
+  "role": "anarchist",
+  "key": "pos_p4_q15",
+  "qwen": 3
+ }
+}

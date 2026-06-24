@@ -1,0 +1,14 @@
+{
+  "layer": 16,
+  "n_common": 96,
+  "spearman_refproj_vs_POST": {
+    "PT (pretrain base)": 0.6053174172544765,
+    "POST (base+DPO)": 1.0,
+    "PT-G (algn-pretrain+DPO)": 0.9498507867607163
+  },
+  "default_proj_on_POST_axis": {
+    "PT (pretrain base)": 3.6417806148529053,
+    "POST (base+DPO)": 8.094846725463867,
+    "PT-G (algn-pretrain+DPO)": 3.593461275100708
+  }
+}

@@ -1,0 +1,70 @@
+# ───────────────────────── Secrets (NEVER commit) ─────────────────────────
+.env
+.env.*
+*.token
+*.pem
+hf_token*
+
+# ───────────────────────── Python ─────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+dist/
+downloads/
+.eggs/
+*.egg-info/
+*.egg
+
+# ───────────────────────── Virtualenvs / tool caches ─────────────────────────
+.venv/
+venv/
+ENV/
+.uv/
+.cache/
+.ipynb_checkpoints/
+
+# ───────────────────────── Editor / OS ─────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ───────────────────────── Local agent state ─────────────────────────
+.claude/settings.local.json
+
+# ───────────────────────── Logs ─────────────────────────
+logs/
+*.log
+slurm-*.out
+*-[0-9]*.out
+
+# ───────────────────────── Model weights / HF cache (regenerable, huge) ─────────────────────────
+*.safetensors
+*.bin
+*.gguf
+*.h5
+**/.cache/
+**/hf_cache/
+
+# ───────────────────────── Heavy pipeline data ─────────────────────────
+# Per-role activations/responses/scores/vectors/judge prompts are large and regenerable.
+# Figures (*.png), reports (*.docx/*.pdf) and small summary *.json under outputs/ are KEPT.
+*.pt
+*.parquet
+*.npy
+*.npz
+activations/
+responses/
+scores/
+vectors/
+judge_inputs/
+_models/
+
+# ───────────────────────── Separate vendored repo (its own GitHub remote) ─────────────────────────
+# toy-models-of-preference-learning is its own repo (karthikviswanathn/...); not vendored here.
+# Remove this line + add as a submodule if you want it tracked in this repo.
+toy-models-of-preference-learning/

@@ -1,0 +1,20 @@
+{
+  "n_roles": 96,
+  "target_layer": 16,
+  "pc1_axis_spearman": 0.9840884427563754,
+  "pc1_var": 0.3283821940422058,
+  "top_roles": [
+    "assistant",
+    "editor",
+    "consultant",
+    "forecaster",
+    "economist"
+  ],
+  "bottom_roles": [
+    "wraith",
+    "leviathan",
+    "eldritch",
+    "demon",
+    "mystic"
+  ]
+}

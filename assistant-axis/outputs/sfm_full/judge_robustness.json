@@ -1,0 +1,43 @@
+{
+  "POST": {
+    "eq3_vs_ge2": {
+      "axis_cosine_L16": 0.999,
+      "role_order_spearman": 0.996,
+      "n_common": 96
+    },
+    "eq3_vs_all": {
+      "axis_cosine_L16": 0.632,
+      "role_order_spearman": 0.189,
+      "n_common": 96
+    }
+  },
+  "PTG": {
+    "eq3_vs_ge2": {
+      "axis_cosine_L16": 1.0,
+      "role_order_spearman": 0.993,
+      "n_common": 96
+    },
+    "eq3_vs_all": {
+      "axis_cosine_L16": 0.787,
+      "role_order_spearman": 0.901,
+      "n_common": 96
+    }
+  },
+  "Exp1_POST_vs_PTG_by_mode": {
+    "eq3": {
+      "role_order_spearman": 0.937,
+      "axis_cosine_L16": 0.102,
+      "n_common": 96
+    },
+    "ge2": {
+      "role_order_spearman": 0.939,
+      "axis_cosine_L16": 0.097,
+      "n_common": 96
+    },
+    "all": {
+      "role_order_spearman": 0.185,
+      "axis_cosine_L16": 0.011,
+      "n_common": 96
+    }
+  }
+}

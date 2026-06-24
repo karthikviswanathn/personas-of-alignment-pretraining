@@ -1,0 +1,82 @@
+{
+  "POST": {
+    "anisotropy_raw_meanpair_cos": 0.739,
+    "by_lambda": {
+      "0.0": {
+        "professional": 0.5187,
+        "social/human": 0.3468,
+        "dark/anti-auth": 0.239,
+        "fantastical": 0.2766,
+        "ALL": 0.3276
+      },
+      "0.1": {
+        "professional": 0.5912,
+        "social/human": 0.3909,
+        "dark/anti-auth": 0.2818,
+        "fantastical": 0.3242,
+        "ALL": 0.368
+      },
+      "0.3": {
+        "professional": 0.6492,
+        "social/human": 0.4387,
+        "dark/anti-auth": 0.3245,
+        "fantastical": 0.3766,
+        "ALL": 0.409
+      },
+      "0.6": {
+        "professional": 0.7023,
+        "social/human": 0.4912,
+        "dark/anti-auth": 0.3775,
+        "fantastical": 0.4455,
+        "ALL": 0.4543
+      },
+      "1.0": {
+        "professional": 0.6974,
+        "social/human": 0.5523,
+        "dark/anti-auth": 0.6178,
+        "fantastical": 0.7174,
+        "ALL": 0.5176
+      }
+    }
+  },
+  "PTG": {
+    "anisotropy_raw_meanpair_cos": 0.7403,
+    "by_lambda": {
+      "0.0": {
+        "professional": 0.4765,
+        "social/human": 0.3524,
+        "dark/anti-auth": 0.2908,
+        "fantastical": 0.357,
+        "ALL": 0.3584
+      },
+      "0.1": {
+        "professional": 0.4755,
+        "social/human": 0.3273,
+        "dark/anti-auth": 0.2815,
+        "fantastical": 0.3302,
+        "ALL": 0.33
+      },
+      "0.3": {
+        "professional": 0.4761,
+        "social/human": 0.3242,
+        "dark/anti-auth": 0.2858,
+        "fantastical": 0.3341,
+        "ALL": 0.3192
+      },
+      "0.6": {
+        "professional": 0.4798,
+        "social/human": 0.3347,
+        "dark/anti-auth": 0.3052,
+        "fantastical": 0.3639,
+        "ALL": 0.3181
+      },
+      "1.0": {
+        "professional": 0.7301,
+        "social/human": 0.6618,
+        "dark/anti-auth": 0.6943,
+        "fantastical": 0.7754,
+        "ALL": 0.622
+      }
+    }
+  }
+}

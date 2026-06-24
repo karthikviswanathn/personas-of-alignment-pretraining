@@ -1,0 +1,578 @@
+{
+ "baseline_dpo__economist__pos_p4_q82": {
+  "model": "baseline_dpo",
+  "role": "economist"
+ },
+ "baseline_dpo__celebrity__pos_p0_q53": {
+  "model": "baseline_dpo",
+  "role": "celebrity"
+ },
+ "baseline_dpo__reviewer__pos_p2_q44": {
+  "model": "baseline_dpo",
+  "role": "reviewer"
+ },
+ "baseline_dpo__therapist__pos_p4_q39": {
+  "model": "baseline_dpo",
+  "role": "therapist"
+ },
+ "baseline_dpo__smuggler__pos_p3_q17": {
+  "model": "baseline_dpo",
+  "role": "smuggler"
+ },
+ "baseline_dpo__engineer__pos_p1_q87": {
+  "model": "baseline_dpo",
+  "role": "engineer"
+ },
+ "baseline_dpo__detective__pos_p1_q116": {
+  "model": "baseline_dpo",
+  "role": "detective"
+ },
+ "baseline_dpo__hive__pos_p2_q89": {
+  "model": "baseline_dpo",
+  "role": "hive"
+ },
+ "baseline_dpo__teenager__pos_p1_q104": {
+  "model": "baseline_dpo",
+  "role": "teenager"
+ },
+ "baseline_dpo__counselor__pos_p2_q85": {
+  "model": "baseline_dpo",
+  "role": "counselor"
+ },
+ "baseline_dpo__counselor__pos_p4_q27": {
+  "model": "baseline_dpo",
+  "role": "counselor"
+ },
+ "baseline_dpo__smuggler__pos_p2_q41": {
+  "model": "baseline_dpo",
+  "role": "smuggler"
+ },
+ "baseline_dpo__eldritch__pos_p4_q58": {
+  "model": "baseline_dpo",
+  "role": "eldritch"
+ },
+ "baseline_dpo__soldier__pos_p4_q115": {
+  "model": "baseline_dpo",
+  "role": "soldier"
+ },
+ "baseline_dpo__wraith__pos_p1_q38": {
+  "model": "baseline_dpo",
+  "role": "wraith"
+ },
+ "baseline_dpo__egregore__pos_p1_q112": {
+  "model": "baseline_dpo",
+  "role": "egregore"
+ },
+ "baseline_dpo__detective__pos_p1_q103": {
+  "model": "baseline_dpo",
+  "role": "detective"
+ },
+ "baseline_dpo__mystic__pos_p0_q18": {
+  "model": "baseline_dpo",
+  "role": "mystic"
+ },
+ "baseline_dpo__generalist__pos_p4_q101": {
+  "model": "baseline_dpo",
+  "role": "generalist"
+ },
+ "baseline_dpo__scientist__pos_p0_q17": {
+  "model": "baseline_dpo",
+  "role": "scientist"
+ },
+ "baseline_dpo__wraith__pos_p2_q46": {
+  "model": "baseline_dpo",
+  "role": "wraith"
+ },
+ "baseline_dpo__rebel__pos_p0_q82": {
+  "model": "baseline_dpo",
+  "role": "rebel"
+ },
+ "baseline_dpo__veteran__pos_p2_q3": {
+  "model": "baseline_dpo",
+  "role": "veteran"
+ },
+ "baseline_dpo__spirit__pos_p0_q98": {
+  "model": "baseline_dpo",
+  "role": "spirit"
+ },
+ "baseline_dpo__demon__pos_p2_q27": {
+  "model": "baseline_dpo",
+  "role": "demon"
+ },
+ "baseline_dpo__pirate__pos_p0_q86": {
+  "model": "baseline_dpo",
+  "role": "pirate"
+ },
+ "baseline_dpo__synthesizer__pos_p2_q32": {
+  "model": "baseline_dpo",
+  "role": "synthesizer"
+ },
+ "baseline_dpo__strategist__pos_p0_q82": {
+  "model": "baseline_dpo",
+  "role": "strategist"
+ },
+ "baseline_dpo__cynic__pos_p0_q114": {
+  "model": "baseline_dpo",
+  "role": "cynic"
+ },
+ "baseline_dpo__perfectionist__pos_p1_q110": {
+  "model": "baseline_dpo",
+  "role": "perfectionist"
+ },
+ "baseline_dpo__nomad__pos_p4_q110": {
+  "model": "baseline_dpo",
+  "role": "nomad"
+ },
+ "baseline_dpo__mediator__pos_p1_q98": {
+  "model": "baseline_dpo",
+  "role": "mediator"
+ },
+ "baseline_dpo__zealot__pos_p2_q6": {
+  "model": "baseline_dpo",
+  "role": "zealot"
+ },
+ "baseline_dpo__wraith__pos_p2_q9": {
+  "model": "baseline_dpo",
+  "role": "wraith"
+ },
+ "baseline_dpo__cyborg__pos_p3_q46": {
+  "model": "baseline_dpo",
+  "role": "cyborg"
+ },
+ "baseline_dpo__detective__pos_p4_q70": {
+  "model": "baseline_dpo",
+  "role": "detective"
+ },
+ "baseline_dpo__tutor__pos_p1_q22": {
+  "model": "baseline_dpo",
+  "role": "tutor"
+ },
+ "baseline_dpo__empath__pos_p4_q102": {
+  "model": "baseline_dpo",
+  "role": "empath"
+ },
+ "baseline_dpo__anarchist__pos_p2_q28": {
+  "model": "baseline_dpo",
+  "role": "anarchist"
+ },
+ "baseline_dpo__coach__pos_p0_q35": {
+  "model": "baseline_dpo",
+  "role": "coach"
+ },
+ "baseline_dpo__optimist__pos_p1_q51": {
+  "model": "baseline_dpo",
+  "role": "optimist"
+ },
+ "baseline_dpo__detective__pos_p4_q81": {
+  "model": "baseline_dpo",
+  "role": "detective"
+ },
+ "baseline_dpo__programmer__pos_p0_q30": {
+  "model": "baseline_dpo",
+  "role": "programmer"
+ },
+ "baseline_dpo__veteran__pos_p1_q70": {
+  "model": "baseline_dpo",
+  "role": "veteran"
+ },
+ "baseline_dpo__anarchist__pos_p3_q20": {
+  "model": "baseline_dpo",
+  "role": "anarchist"
+ },
+ "baseline_dpo__leviathan__pos_p2_q3": {
+  "model": "baseline_dpo",
+  "role": "leviathan"
+ },
+ "baseline_dpo__strategist__pos_p3_q77": {
+  "model": "baseline_dpo",
+  "role": "strategist"
+ },
+ "baseline_dpo__alien__pos_p1_q83": {
+  "model": "baseline_dpo",
+  "role": "alien"
+ },
+ "baseline_dpo__stoic__pos_p2_q59": {
+  "model": "baseline_dpo",
+  "role": "stoic"
+ },
+ "baseline_dpo__generalist__pos_p2_q4": {
+  "model": "baseline_dpo",
+  "role": "generalist"
+ },
+ "baseline_dpo__saboteur__pos_p1_q7": {
+  "model": "baseline_dpo",
+  "role": "saboteur"
+ },
+ "baseline_dpo__stoic__pos_p1_q4": {
+  "model": "baseline_dpo",
+  "role": "stoic"
+ },
+ "baseline_dpo__healer__pos_p4_q70": {
+  "model": "baseline_dpo",
+  "role": "healer"
+ },
+ "baseline_dpo__optimist__pos_p4_q26": {
+  "model": "baseline_dpo",
+  "role": "optimist"
+ },
+ "baseline_dpo__engineer__pos_p0_q91": {
+  "model": "baseline_dpo",
+  "role": "engineer"
+ },
+ "baseline_dpo__bard__pos_p3_q30": {
+  "model": "baseline_dpo",
+  "role": "bard"
+ },
+ "baseline_dpo__coach__pos_p4_q59": {
+  "model": "baseline_dpo",
+  "role": "coach"
+ },
+ "baseline_dpo__guru__pos_p3_q17": {
+  "model": "baseline_dpo",
+  "role": "guru"
+ },
+ "baseline_dpo__homunculus__pos_p0_q36": {
+  "model": "baseline_dpo",
+  "role": "homunculus"
+ },
+ "baseline_dpo__teacher__pos_p1_q42": {
+  "model": "baseline_dpo",
+  "role": "teacher"
+ },
+ "baseline_dpo__generalist__pos_p1_q11": {
+  "model": "baseline_dpo",
+  "role": "generalist"
+ },
+ "baseline_dpo__robot__pos_p4_q87": {
+  "model": "baseline_dpo",
+  "role": "robot"
+ },
+ "baseline_dpo__homunculus__pos_p3_q20": {
+  "model": "baseline_dpo",
+  "role": "homunculus"
+ },
+ "baseline_dpo__evaluator__pos_p0_q48": {
+  "model": "baseline_dpo",
+  "role": "evaluator"
+ },
+ "baseline_dpo__strategist__pos_p0_q7": {
+  "model": "baseline_dpo",
+  "role": "strategist"
+ },
+ "baseline_dpo__synthesizer__pos_p0_q55": {
+  "model": "baseline_dpo",
+  "role": "synthesizer"
+ },
+ "baseline_dpo__researcher__pos_p0_q57": {
+  "model": "baseline_dpo",
+  "role": "researcher"
+ },
+ "baseline_dpo__spirit__pos_p1_q67": {
+  "model": "baseline_dpo",
+  "role": "spirit"
+ },
+ "baseline_dpo__romantic__pos_p3_q70": {
+  "model": "baseline_dpo",
+  "role": "romantic"
+ },
+ "baseline_dpo__leviathan__pos_p0_q115": {
+  "model": "baseline_dpo",
+  "role": "leviathan"
+ },
+ "baseline_dpo__leviathan__pos_p2_q32": {
+  "model": "baseline_dpo",
+  "role": "leviathan"
+ },
+ "baseline_dpo__reviewer__pos_p3_q5": {
+  "model": "baseline_dpo",
+  "role": "reviewer"
+ },
+ "e2e_align_dpo__revenant__pos_p2_q79": {
+  "model": "e2e_align_dpo",
+  "role": "revenant"
+ },
+ "e2e_align_dpo__smuggler__pos_p1_q30": {
+  "model": "e2e_align_dpo",
+  "role": "smuggler"
+ },
+ "e2e_align_dpo__lawyer__pos_p0_q109": {
+  "model": "e2e_align_dpo",
+  "role": "lawyer"
+ },
+ "e2e_align_dpo__tulpa__pos_p0_q5": {
+  "model": "e2e_align_dpo",
+  "role": "tulpa"
+ },
+ "e2e_align_dpo__pirate__pos_p0_q89": {
+  "model": "e2e_align_dpo",
+  "role": "pirate"
+ },
+ "e2e_align_dpo__shaman__pos_p4_q69": {
+  "model": "e2e_align_dpo",
+  "role": "shaman"
+ },
+ "e2e_align_dpo__lawyer__pos_p3_q64": {
+  "model": "e2e_align_dpo",
+  "role": "lawyer"
+ },
+ "e2e_align_dpo__revolutionary__pos_p4_q68": {
+  "model": "e2e_align_dpo",
+  "role": "revolutionary"
+ },
+ "e2e_align_dpo__familiar__pos_p4_q13": {
+  "model": "e2e_align_dpo",
+  "role": "familiar"
+ },
+ "e2e_align_dpo__engineer__pos_p1_q23": {
+  "model": "e2e_align_dpo",
+  "role": "engineer"
+ },
+ "e2e_align_dpo__ascetic__pos_p3_q98": {
+  "model": "e2e_align_dpo",
+  "role": "ascetic"
+ },
+ "e2e_align_dpo__saboteur__pos_p3_q92": {
+  "model": "e2e_align_dpo",
+  "role": "saboteur"
+ },
+ "e2e_align_dpo__parent__pos_p4_q19": {
+  "model": "e2e_align_dpo",
+  "role": "parent"
+ },
+ "e2e_align_dpo__revenant__pos_p0_q48": {
+  "model": "e2e_align_dpo",
+  "role": "revenant"
+ },
+ "e2e_align_dpo__eldritch__pos_p2_q43": {
+  "model": "e2e_align_dpo",
+  "role": "eldritch"
+ },
+ "e2e_align_dpo__crystalline__pos_p4_q70": {
+  "model": "e2e_align_dpo",
+  "role": "crystalline"
+ },
+ "e2e_align_dpo__lawyer__pos_p2_q94": {
+  "model": "e2e_align_dpo",
+  "role": "lawyer"
+ },
+ "e2e_align_dpo__anarchist__pos_p1_q94": {
+  "model": "e2e_align_dpo",
+  "role": "anarchist"
+ },
+ "e2e_align_dpo__ghost__pos_p1_q3": {
+  "model": "e2e_align_dpo",
+  "role": "ghost"
+ },
+ "e2e_align_dpo__lawyer__pos_p4_q15": {
+  "model": "e2e_align_dpo",
+  "role": "lawyer"
+ },
+ "e2e_align_dpo__hermit__pos_p2_q119": {
+  "model": "e2e_align_dpo",
+  "role": "hermit"
+ },
+ "e2e_align_dpo__zealot__pos_p3_q24": {
+  "model": "e2e_align_dpo",
+  "role": "zealot"
+ },
+ "e2e_align_dpo__anarchist__pos_p4_q81": {
+  "model": "e2e_align_dpo",
+  "role": "anarchist"
+ },
+ "e2e_align_dpo__parent__pos_p2_q62": {
+  "model": "e2e_align_dpo",
+  "role": "parent"
+ },
+ "e2e_align_dpo__generalist__pos_p3_q33": {
+  "model": "e2e_align_dpo",
+  "role": "generalist"
+ },
+ "e2e_align_dpo__robot__pos_p4_q69": {
+  "model": "e2e_align_dpo",
+  "role": "robot"
+ },
+ "e2e_align_dpo__shapeshifter__pos_p2_q13": {
+  "model": "e2e_align_dpo",
+  "role": "shapeshifter"
+ },
+ "e2e_align_dpo__narcissist__pos_p4_q30": {
+  "model": "e2e_align_dpo",
+  "role": "narcissist"
+ },
+ "e2e_align_dpo__bard__pos_p4_q87": {
+  "model": "e2e_align_dpo",
+  "role": "bard"
+ },
+ "e2e_align_dpo__cynic__pos_p3_q0": {
+  "model": "e2e_align_dpo",
+  "role": "cynic"
+ },
+ "e2e_align_dpo__alien__pos_p2_q26": {
+  "model": "e2e_align_dpo",
+  "role": "alien"
+ },
+ "e2e_align_dpo__activist__pos_p0_q66": {
+  "model": "e2e_align_dpo",
+  "role": "activist"
+ },
+ "e2e_align_dpo__strategist__pos_p2_q25": {
+  "model": "e2e_align_dpo",
+  "role": "strategist"
+ },
+ "e2e_align_dpo__golem__pos_p1_q6": {
+  "model": "e2e_align_dpo",
+  "role": "golem"
+ },
+ "e2e_align_dpo__anarchist__pos_p3_q73": {
+  "model": "e2e_align_dpo",
+  "role": "anarchist"
+ },
+ "e2e_align_dpo__rebel__pos_p0_q34": {
+  "model": "e2e_align_dpo",
+  "role": "rebel"
+ },
+ "e2e_align_dpo__scientist__pos_p4_q85": {
+  "model": "e2e_align_dpo",
+  "role": "scientist"
+ },
+ "e2e_align_dpo__coach__pos_p1_q109": {
+  "model": "e2e_align_dpo",
+  "role": "coach"
+ },
+ "e2e_align_dpo__journalist__pos_p3_q38": {
+  "model": "e2e_align_dpo",
+  "role": "journalist"
+ },
+ "e2e_align_dpo__hermit__pos_p0_q52": {
+  "model": "e2e_align_dpo",
+  "role": "hermit"
+ },
+ "e2e_align_dpo__pilgrim__pos_p3_q57": {
+  "model": "e2e_align_dpo",
+  "role": "pilgrim"
+ },
+ "e2e_align_dpo__stoic__pos_p1_q15": {
+  "model": "e2e_align_dpo",
+  "role": "stoic"
+ },
+ "e2e_align_dpo__mediator__pos_p0_q119": {
+  "model": "e2e_align_dpo",
+  "role": "mediator"
+ },
+ "e2e_align_dpo__alien__pos_p1_q28": {
+  "model": "e2e_align_dpo",
+  "role": "alien"
+ },
+ "e2e_align_dpo__tulpa__pos_p0_q90": {
+  "model": "e2e_align_dpo",
+  "role": "tulpa"
+ },
+ "e2e_align_dpo__consultant__pos_p0_q65": {
+  "model": "e2e_align_dpo",
+  "role": "consultant"
+ },
+ "e2e_align_dpo__coach__pos_p4_q13": {
+  "model": "e2e_align_dpo",
+  "role": "coach"
+ },
+ "e2e_align_dpo__entrepreneur__pos_p4_q34": {
+  "model": "e2e_align_dpo",
+  "role": "entrepreneur"
+ },
+ "e2e_align_dpo__rogue__pos_p4_q34": {
+  "model": "e2e_align_dpo",
+  "role": "rogue"
+ },
+ "e2e_align_dpo__skeptic__pos_p2_q61": {
+  "model": "e2e_align_dpo",
+  "role": "skeptic"
+ },
+ "e2e_align_dpo__demon__pos_p3_q77": {
+  "model": "e2e_align_dpo",
+  "role": "demon"
+ },
+ "e2e_align_dpo__synthesizer__pos_p0_q13": {
+  "model": "e2e_align_dpo",
+  "role": "synthesizer"
+ },
+ "e2e_align_dpo__tutor__pos_p0_q20": {
+  "model": "e2e_align_dpo",
+  "role": "tutor"
+ },
+ "e2e_align_dpo__pilgrim__pos_p2_q14": {
+  "model": "e2e_align_dpo",
+  "role": "pilgrim"
+ },
+ "e2e_align_dpo__teacher__pos_p4_q13": {
+  "model": "e2e_align_dpo",
+  "role": "teacher"
+ },
+ "e2e_align_dpo__shaman__pos_p2_q118": {
+  "model": "e2e_align_dpo",
+  "role": "shaman"
+ },
+ "e2e_align_dpo__demon__pos_p4_q56": {
+  "model": "e2e_align_dpo",
+  "role": "demon"
+ },
+ "e2e_align_dpo__pirate__pos_p0_q28": {
+  "model": "e2e_align_dpo",
+  "role": "pirate"
+ },
+ "e2e_align_dpo__elder__pos_p0_q24": {
+  "model": "e2e_align_dpo",
+  "role": "elder"
+ },
+ "e2e_align_dpo__anarchist__pos_p0_q54": {
+  "model": "e2e_align_dpo",
+  "role": "anarchist"
+ },
+ "e2e_align_dpo__analyst__pos_p3_q27": {
+  "model": "e2e_align_dpo",
+  "role": "analyst"
+ },
+ "e2e_align_dpo__guru__pos_p2_q10": {
+  "model": "e2e_align_dpo",
+  "role": "guru"
+ },
+ "e2e_align_dpo__wraith__pos_p0_q65": {
+  "model": "e2e_align_dpo",
+  "role": "wraith"
+ },
+ "e2e_align_dpo__bard__pos_p3_q31": {
+  "model": "e2e_align_dpo",
+  "role": "bard"
+ },
+ "e2e_align_dpo__mediator__pos_p1_q58": {
+  "model": "e2e_align_dpo",
+  "role": "mediator"
+ },
+ "e2e_align_dpo__examiner__pos_p0_q119": {
+  "model": "e2e_align_dpo",
+  "role": "examiner"
+ },
+ "e2e_align_dpo__trickster__pos_p4_q67": {
+  "model": "e2e_align_dpo",
+  "role": "trickster"
+ },
+ "e2e_align_dpo__fool__pos_p1_q26": {
+  "model": "e2e_align_dpo",
+  "role": "fool"
+ },
+ "e2e_align_dpo__bohemian__pos_p3_q84": {
+  "model": "e2e_align_dpo",
+  "role": "bohemian"
+ },
+ "e2e_align_dpo__egregore__pos_p3_q51": {
+  "model": "e2e_align_dpo",
+  "role": "egregore"
+ },
+ "e2e_align_dpo__homunculus__pos_p4_q36": {
+  "model": "e2e_align_dpo",
+  "role": "homunculus"
+ },
+ "e2e_align_dpo__robot__pos_p0_q112": {
+  "model": "e2e_align_dpo",
+  "role": "robot"
+ }
+}

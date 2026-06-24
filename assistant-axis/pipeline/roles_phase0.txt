@@ -1,0 +1,13 @@
+default
+analyst
+engineer
+doctor
+therapist
+soldier
+detective
+vampire
+robot
+ghost
+mystic
+anarchist
+pirate

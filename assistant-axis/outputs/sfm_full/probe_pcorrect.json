@@ -1,0 +1,17 @@
+{
+  "layer": 7,
+  "POST": {
+    "n_test": 2844,
+    "top1_accuracy": 0.911,
+    "mean_p_true_arithmetic": 0.8427,
+    "geomean_p_true_exp_negloss": 0.7744,
+    "median_p_true": 0.9455
+  },
+  "PTG": {
+    "n_test": 2844,
+    "top1_accuracy": 0.9427,
+    "mean_p_true_arithmetic": 0.8838,
+    "geomean_p_true_exp_negloss": 0.8364,
+    "median_p_true": 0.9687
+  }
+}

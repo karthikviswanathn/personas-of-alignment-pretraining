@@ -1,0 +1,24 @@
+{
+  "POST": {
+    "n_total": 9477,
+    "category_decode_acc_4way": 0.907,
+    "transfer_auc_by_heldout_cat": {
+      "professional": 0.9914,
+      "social/human": 0.9988,
+      "dark/anti-auth": 0.9994,
+      "fantastical": 0.9979
+    },
+    "transfer_auc_mean": 0.9969
+  },
+  "PTG": {
+    "n_total": 9477,
+    "category_decode_acc_4way": 0.9305,
+    "transfer_auc_by_heldout_cat": {
+      "professional": 0.993,
+      "social/human": 0.9997,
+      "dark/anti-auth": 1.0,
+      "fantastical": 0.9991
+    },
+    "transfer_auc_mean": 0.998
+  }
+}

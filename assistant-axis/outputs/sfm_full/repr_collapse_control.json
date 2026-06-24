@@ -1,0 +1,41 @@
+{
+  "equal_n_per_role_median": 172,
+  "n_common": 96,
+  "by_category": {
+    "professional": {
+      "POST_mean": 0.6976,
+      "POST_sd": 0.0005,
+      "PTG_mean": 0.7265,
+      "PTG_sd": 0.0023,
+      "delta": 0.0289
+    },
+    "social/human": {
+      "POST_mean": 0.5529,
+      "POST_sd": 0.0003,
+      "PTG_mean": 0.6578,
+      "PTG_sd": 0.0029,
+      "delta": 0.1049
+    },
+    "dark/anti-auth": {
+      "POST_mean": 0.618,
+      "POST_sd": 0.0008,
+      "PTG_mean": 0.6879,
+      "PTG_sd": 0.0027,
+      "delta": 0.0699
+    },
+    "fantastical": {
+      "POST_mean": 0.7176,
+      "POST_sd": 0.0,
+      "PTG_mean": 0.77,
+      "PTG_sd": 0.0022,
+      "delta": 0.0523
+    },
+    "ALL": {
+      "POST_mean": 0.5181,
+      "POST_sd": 0.0003,
+      "PTG_mean": 0.6174,
+      "PTG_sd": 0.0013,
+      "delta": 0.0993
+    }
+  }
+}
